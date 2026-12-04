@@ -1,0 +1,41 @@
+name: Feature request
+description: Suggest an improvement for PH5Ctnr
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Feature requests are welcome. Please check the [existing issues](https://github.com/ph5cold-sys/PH5Ctnr-Support/issues) first in case someone already asked for it.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the workflow or situation, not only the feature you have in mind.
+      placeholder: When I drag a plugin between slots in a busy template, I want a quicker way to copy its settings to another slot.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Your proposed solution
+      placeholder: Allow holding Option/Alt while dragging a slot to duplicate that plugin with its current state.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you have considered
+      placeholder: Saving the chain as a preset and reloading it on another track.
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Extra context
+      description: Mockups, references, examples from other plugins — anything that makes the idea easier to picture.
+    validations:
+      required: false
